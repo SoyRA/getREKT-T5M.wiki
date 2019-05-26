@@ -1,0 +1,1 @@
+<p align="center"><b>AVISO</b><br>La información aquí presente puede no ser 100% precisa.<br>Si crees que necesita algún cambio, puedes solicitarlo.</p>
