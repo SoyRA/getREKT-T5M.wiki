@@ -1,6 +1,6 @@
 - [Inicio](../wiki)
   - [Características](../wiki#caracter%C3%ADsticas)
-  - [Guía de instalación de getREKT T5M](../wikiguía-de-instalación-de-getrekt-t5m)
+  - [Guía de instalación de getREKT T5M](../wiki#guía-de-instalación-de-getrekt-t5m)
   - [Pedir ayuda](../wiki#pedir-ayuda)
   - [Reportar un fallo](../wiki#reportar-un-fallo-bug)
 - [Cliente](../wiki/Cliente)
