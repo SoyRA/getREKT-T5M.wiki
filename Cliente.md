@@ -4,7 +4,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 - Conexión a Internet.
 - Una copia del [Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar) ([no es obligatorio los DLC](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar)).
   - Además del [Visual C++ 2010 Redistributable](https://www.microsoft.com/es-ar/download/details.aspx?id=5555) y [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-us/download/details.aspx?id=8109) que vienen con el juego de Steam (y se instalan si has iniciado el juego por Steam tras instalar / verificar el juego).
-- Registrarse en [getREKT](http://getrektby.us/)
+- Registrarse en [getREKT](http://getrektby.us/).
 - Permitir **t5m.exe**, **BlackOps.exe** y **BlackOpsMP.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
 - Leer todo para no cometer errores, preferiblemente leer (y comprender) antes de hacer.
 
