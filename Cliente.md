@@ -16,7 +16,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
 
 1. Ve a donde tienes el juego base (**\steamapps\common\Call of Duty Black Ops**) y crea una carpeta llamada **getREKT**.
-2. Descarga el [t5m.exe](https://t5m.getrektby.us/t5m.exe) y muevelo a la carpeta **getREKT** que has creado.
+2. Descarga el [t5m.zip](https://t5m.getrektby.us/t5m.7z), extraelo y mueve el **t5m.exe** a la carpeta **getREKT** que has creado.
 3. Ejecuta **t5m.exe** como administrador y espera a que descarguen todos los archivos necesarios.
 4. Selecciona la carpeta donde tienes el juego base instalado (**\steamapps\common\Call of Duty Black Ops**).
 5. Escribe tu usuario y contraseña que has usado al registrarte en [getREKT](http://getrektby.us/).
