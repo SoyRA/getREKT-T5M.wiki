@@ -10,6 +10,12 @@
 ## ¿Qué idiomas puedo usar?
 - Deberían de funcionar todos, pero por ahora solo se ha verificado en **Inglés** y **Español**.
 
+## ¿Puedo tener el juego de Steam y T5M en la misma carpeta?
+- Sí, dado que T5M no modifica ningún archivo del juego.
+
+## ¿Puedo tener VAC o Game Ban por usar T5M?
+- No, no corres riesgo alguno dado que T5M no modifica ningún archivo del juego.
+
 ## ¿Qué modos soporta T5M?
 - Un jugador (SP | Solo)
 - Zombis (ZM | Solo - Partida Privada - Matchmaking)
@@ -17,6 +23,9 @@
 
 ## ¿Cómo puedo iniciar el Modo Multijugador?
 - Como verás, al iniciar el **t5m.exe** se inicia el Modo Individual / Zombis. Si queres acceder al Modo Multijugador, deberás de leer esto: [How to switch to T5M Multiplayer](https://getrektby.us/viewtopic.php?f=6&t=187)
+
+## ¿Cómo puedo agregar amigos?
+- Ve a [getREKT - Friends](https://getrektby.us/friends.php) y escribe el nombre de usuario de la persona que quieras agregar.
 
 ## ¿Puedo usar LinkerMod?
 - Si, sigue está guía: [Installing LinkerMod](https://getrektby.us/viewtopic.php?f=6&t=190)
