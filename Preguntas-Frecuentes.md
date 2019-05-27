@@ -42,7 +42,7 @@
 
 ## ¿Cómo puedo reparar/verificar mis archivos de T5M?
 - Elimina el archivo **caches.xml**
-- Descarga la última versión del [t5m.exe](https://t5m.getrektby.us/t5m.exe)
+- Descarga la última versión del [t5m.exe](https://t5m.getrektby.us/t5m.7z)
 - Ejecuta el **t5m.exe** como administrador y listo.
 
 ## ¿Puedo tener Cliente y Servidor en la misma carpeta?
