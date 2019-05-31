@@ -42,7 +42,7 @@
 
 ## ¿Cómo puedo reparar/verificar mis archivos de T5M?
 - Elimina el archivo **caches.xml**
-- Descarga la última versión del [t5m.exe](https://t5m.getrektby.us/t5m.7z)
+- Descarga la última versión del [t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe)
 - Ejecuta el **t5m.exe** como administrador y listo.
 
 ## ¿Puedo tener Cliente y Servidor en la misma carpeta?
