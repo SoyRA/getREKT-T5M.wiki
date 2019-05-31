@@ -17,7 +17,7 @@
 - Es probable que tus estadísticas estén corruptas, prueba con otro PC / Conexión y si eso no funciona, pide que tus estadísticas se restablezcan.
 
 ## Inicio T5M y me sale: There is an important update available. (...)
-- Descarga la última versión del [t5m.exe](https://t5m.getrektby.us/t5m.7z)
+- Descarga la última versión del [t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe)
 
 ## Me sale un mensaje diciendo: Los servidores de CoD: BO no están disponibles y (...)
 - Significa que el **Servidor Maestro de getREKT T5M** se encuentra **caído temporalmente**.
