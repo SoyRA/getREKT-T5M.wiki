@@ -27,8 +27,8 @@ Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar 
 3. Ejecuta **t5m.exe** como administrador y espera a que descarguen todos los archivos necesarios.
 4. Selecciona la carpeta donde tienes el juego base instalado (**\steamapps\common\Call of Duty Black Ops**).
 5. Si pide tu usuario y contraseña de getREKT, cancelalo.
-6. Descarga el **[Start-MP-Server.bat](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/Start-MP-Server.bat)** y ponlo en la carpeta del juego base (**\steamapps\common\Call of Duty Black Ops**).
-7. Descarga el **[MP-Server.cfg](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/main/MP-Server.cfg)** y ponlo en la carpeta **main** del juego base (**\steamapps\common\Call of Duty Black Ops\main**).
+6. Descarga el **[Start-MP-Server.bat](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/Start-MP-Server.bat)** y muevelo a la carpeta **getREKT** que has creado (**\steamapps\common\Call of Duty Black Ops\getREKT**).
+7. Descarga el **[MP-Server.cfg](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/main/MP-Server.cfg)** y muevelo a la carpeta **main** (puede ser que debas crearla) dentro de **getREKT** (**\steamapps\common\Call of Duty Black Ops\getREKT\main**).
 8. Ponte a leer la parte de [Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado).
 9. Listo, ahora te toca iniciar el **Start-MP-Server.bat** tras haber configurado todo.
 
@@ -48,10 +48,7 @@ Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recu
 
 - Deberás eliminar todos los archivos / carpetas, excepto:
 ```
-- BlackOpsMP.exe
-- Start-MP-Server.bat
-- main\iw_00.iwd
-- main\MP-Server.cfg
+ main\iw_00.iwd
 - zone\common\code_post_gfx_mp.ff
 - zone\common\code_pre_gfx_mp.ff
 - zone\common\common_mp.ff
