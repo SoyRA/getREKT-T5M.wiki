@@ -49,8 +49,8 @@ Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recu
 - Deberás eliminar todos los archivos / carpetas, excepto:
 ```
  main\iw_00.iwd
-- zone\common\code_post_gfx_mp.ff
-- zone\common\code_pre_gfx_mp.ff
+- zone\common\code_post_gfx_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
+- zone\common\code_pre_gfx_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
 - zone\common\common_mp.ff
 - zone\common\mp_area51.ff
 - zone\common\mp_array.ff
@@ -78,8 +78,8 @@ Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recu
 - zone\common\mp_stadium.ff
 - zone\common\mp_villa.ff
 - zone\common\mp_zoo.ff
-- zone\common\patch_mp.ff
-- zone\common\patch_ui_mp.ff
+- zone\common\patch_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
+- zone\common\patch_ui_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
 - zone\common\ui_mp.ff
 - zone\common\ui_viewer_mp.ff
 - zone\English\en_code_post_gfx_mp.ff
@@ -111,11 +111,10 @@ Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recu
 - zone\English\en_mp_stadium.ff
 - zone\English\en_mp_villa.ff
 - zone\English\en_mp_zoo.ff
-- zone\English\en_patch_mp.ff
+- zone\English\en_patch_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
 - zone\English\en_ui_mp.ff
 - localization.txt
 - binkw32.dll
-- steam_api.dll
 ```
 - Y ahora debes abrir estos archivos con [WinRAR](https://www.winrar.es/) o [7-Zip](https://www.7-zip.org/):
 ```
