@@ -19,6 +19,11 @@
 ## Inicio T5M y me sale: There is an important update available. (...)
 - Descarga la última versión del [t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe)
 
+## Unable to open data/.keep for writing.
+- Cierra **T5M**
+- Entra en la carpeta **data**
+- Elimina el archivo **.keep**
+
 ## Me sale un mensaje diciendo: Los servidores de CoD: BO no están disponibles y (...)
 - Significa que el **Servidor Maestro de getREKT T5M** se encuentra **caído temporalmente**.
 
