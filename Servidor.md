@@ -4,12 +4,12 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 - Conexión a Internet.
 - Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25).
   - Bastante útil para cuando debas editar los archivos archivos .bat y .cfg de más abajo.
-- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=27)
+- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=27).
   - Bastante útil para que sepas cual es el archivo .bat y .cfg :P 
-- Una copia del [Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar) ([no es obligatorio los DLC](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar)).
+- Una copia del [Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar) (no es obligatorio los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar) para tener T5M).
   - Además del [Visual C++ 2010 Redistributable](https://www.microsoft.com/es-ar/download/details.aspx?id=5555) y [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-us/download/details.aspx?id=8109) que vienen con el juego de Steam (y se instalan si has iniciado el juego por Steam tras instalar / verificar el juego).
-- Abrir los puertos necesarios en tu Cable-Módem / Router (deberás buscar como hacerlo, algo como "Linksys E900 abrir puertos"...donde Linksys E900 sería el nombre de tu Router).
-- Permitir **t5m.exe** y **BlackOpsMP.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
+- [Abrir los puertos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
+- Permitir **t5m.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
 - Leer todo para no cometer errores, preferiblemente leer (y comprender) antes de hacer.
 
 ### Aviso
@@ -18,6 +18,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 ### Aviso
 - Deberás abrir el puerto que uses con el comando **net_port** (por defecto: 28960).
   - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a 28961, por ejemplo) o tendrás un conflicto entre ambos.
+- Puedes encontrar más información en el [Discord de getREKT](../#enlaces-de-getrekt), revisando los **📌 MENSAJES FIJADOS** en los canales.
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
