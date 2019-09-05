@@ -1,11 +1,16 @@
 ## ¿Qué versiones del juego puedo usar?
-- Necesitas tener una copia actualizada del juego en [Steam](https://store.steampowered.com/app/42700/).
-  - O bien, buscar una copia pirata compatible como: [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-black-ops-dlcs-zombies-multiplayer/) o [AlterWarez](https://dss0.cc/alterwarez/download/t5_full_game.torrent)
+- La última versión del juego en [Steam](https://store.steampowered.com/app/42700/).
+- Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
+  - [AlterWarez](https://dss0.cc/alterwarez/download/t5_full_game.torrent) (Inglés - Juego completo + DLC)
+  - [Google Drive](https://drive.google.com/file/d/1JgR7zy7nG6V2tGmtnWUz_97nW-DDUiPw/view) (Inglés - Juego completo + DLC)
+  - [MEGA](https://mega.nz/#F!YW5UFILQ!07E61S9kovbzanOkZHxWOA?EXx1XQCR) (Inglés - Juego completo + DLC)
+  - [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-black-ops-dlcs-zombies-multiplayer/) (Multilenguaje - Juego completo + DLC)
+    * En este último debes leer, o terminarás descargando todos los idiomas (y posiblemente, se te instale en un idioma que no quieres).
 
 ## ¿Necesito los DLC para jugar?
-- Si vas a usar algo que pertenece a un DLC, lo necesitarás. Pero no es obligatorio para poder usar el contenido base.
-- Puedes comprar los DLC en [Steam](https://store.steampowered.com/app/42700/).
-  - O bien, buscar una copia pirata como: [Tienda T5 DLC](https://idtech3.tk/CoD/T5/), [T5M DLC Store](http://t5dlc.rf.gd/) o [AlterWarez](https://dss0.cc/alterwarez/download/t5_all_dlcs.torrent)
+- No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
+  - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
+- Puedes descargarlos desde [Steam](https://store.steampowered.com/app/42700/), [AlterWarez](https://dss0.cc/alterwarez/download/t5_all_dlcs.torrent), [MEGA](https://mega.nz/#F!YW5UFILQ!07E61S9kovbzanOkZHxWOA!9P4GgChA), [T5M DLC Store](http://t5dlc.rf.gd/) o [Tienda T5 DLC](https://idtech3.tk/CoD/T5/)
 
 ## ¿Qué idiomas puedo usar?
 - Deberían de funcionar todos, pero por ahora solo se ha verificado en **Inglés** y **Español**.
