@@ -60,7 +60,17 @@
 ## ¿Puedo tener Cliente y Servidor en la misma carpeta?
 - Si, dado que se usará el **t5m.exe** y este (al igual que el resto de archivos de T5M) están en una carpeta separada.
 
-## ¿Cómo puedo desbloquear todo?
+## ¿Cómo puedo desbloquear todo en el SP / ZM?
+- Inicia el juego y aparecerás en el menú principal, donde notarás que estás amarrado a una silla.
+- Pulsa rápida y repetidamente la tecla <kbd>BARRA ESPACIADORA</kbd> hasta que tu personaje se levante de la silla.
+- Ve a la izquierda hasta encontrar una computadora en la que te dice **Pulsa F para Usar Computadora**.
+- Escribe `3ARC UNLOCK` para desbloquear todos los niveles del Modo Campaña y Modo Zombis.
+- Escribe `3ARC INTEL` para desbloquear todos los archivos de Inteligencia.
+- Pulsa <kbd>ESC</kbd> para salir de la Computadora, y luego pulsa <kbd>BARRA ESPACIADORA</kbd> para volver a sentarte en la silla.
+- Listo. :P 
+  - Puedes encontrar más códigos en [este enlace](https://gamefaqs.gamespot.com/xbox360/960189-call-of-duty-black-ops/cheats).
+
+## ¿Cómo puedo desbloquear todo en el MP?
 - Jugando, dado que (por ahora) no hay un Unlock All. :c!
   - Pero puedes intentar [abriendo la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribiendo `/statsetbyname rank 49; statsetbyname rankxp 999999999; statsetbyname plevel 15; statsetbyname codpoints 2500000; updategamerprofile; uploadstats` para desbloquear casi todo (pero es posible que no se guarde).
 
