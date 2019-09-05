@@ -62,7 +62,7 @@
 
 ## ¿Cómo puedo desbloquear todo?
 - Jugando, dado que (por ahora) no hay un Unlock All. :c!
-  - Pero puedes intentar [abriendo la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribiendo `/statsetbyname rank 49; statsetbyname rankxp 999999999; statsetbyname plevel 15; statsetbyname codpoints 2500000; updategamerprofile; uploadstats` para desbloquear casi todo (pero es posible que no se guarde).
+  - Pero puedes intentar [abriendo la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribiendo `/statsetbyname rank 49; statsetbyname rankxp 999999999; statsetbyname plevel 15; statsetbyname codpoints 2500000; updategamerprofile; uploadstats` para desbloquear casi todo (pero es posible que no se guarde).
 
 ## He sido baneado del servidor de X ¿Cuál es su sitio web?
 - Los usuarios de getREKT, especialmente el personal y los administradores, no están afiliados o son responsables de ningún servidor en el juego. Sólo el propietario del servidor o el clan que lo aloja es responsable de las acciones que se lleven a cabo en él. Para ponerse en contacto con ellos en caso de un ban o algo más, intente encontrar el sitio web o Discord específico del servidor y no pida ayuda aquí.
