@@ -55,7 +55,7 @@ Puedes poner tu nombre, nombre del servidor, etc. en uno de los 17 colores posib
   - Haz click en **PLAY**
   - Haz click en **PRIVATE MATCH**
   - Configurar todo a tu gusto y dale a **START MATCH** cuando estés listo.
-  - Una vez cargado el mapa, dile a tu amigo que se conecte [abriendo la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) (puede que primero deba ir a **SETTINGS** -> **GAME** -> **ENABLE CONSOLE**: YES) y luego escriba **/connect IP**
+  - Una vez cargado el mapa, dile a tu amigo que se conecte [abriendo la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y luego escriba **/connect IP**
     - Si tienen problemas para unirse, es posible que deban abrir el puerto **3074** (el quien sea host, que verifique el puerto en uso escribiendo **net_port** en la consola) en **TCP** y **UDP** (o jugar en LAN físicamente, o con programas como [Hamachi](https://www.vpn.net/)).
 - **MODO ZOMBIS**
   - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
