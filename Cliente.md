@@ -2,15 +2,15 @@
 Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para poder tener T5M y que este funcione sin problemas.
 
 - Conexión a Internet.
-- Una copia del [Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar) ([no es obligatorio los DLC](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar)).
+- Una copia del [Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar) (no es obligatorio los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar) para tener T5M).
   - Además del [Visual C++ 2010 Redistributable](https://www.microsoft.com/es-ar/download/details.aspx?id=5555) y [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-us/download/details.aspx?id=8109) que vienen con el juego de Steam (y se instalan si has iniciado el juego por Steam tras instalar / verificar el juego).
 - Registrarse en [getREKT](http://getrektby.us/).
-- Permitir **t5m.exe**, **BlackOps.exe** y **BlackOpsMP.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
+- Permitir **t5m.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
 - Leer todo para no cometer errores, preferiblemente leer (y comprender) antes de hacer.
 
 ### Aviso
 - T5M no edita tus archivos del juego, así que puedes [tener el juego de Steam y T5M en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-tener-el-juego-de-steam-y-t5m-en-la-misma-carpeta) y no preocuparte por algún [tipo de ban](../wiki/Preguntas-Frecuentes#puedo-tener-vac-o-game-ban-por-usar-t5m).
-- Puedes leer esta guía (en inglés) que contiene una pequeña explicación de lo que es T5M, su instalación, etc: [RektT5M_for_dumbasses.pdf](https://cdn.discordapp.com/attachments/567732083305218052/579140206842609664/RektT5M_for_dumbasses.pdf)
+- Puedes leer esta guía (en inglés) que contiene una pequeña explicación de lo que es T5M, su instalación, etc: [RektT5M_for_dumbasses.pdf](https://cdn.discordapp.com/attachments/567732083305218052/582959599351758858/RektT5M_for_dumbasses.pdf)
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
