@@ -41,13 +41,13 @@
   - Cerrar dicho mensaje manualmente, provocará que tus estadisticas, clases, etc. no se guarden.
 
 ## Entro a un servidor y estoy como Espectador, no puedo elegir clases ni nada!
-1. [Abre la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg)
+1. [Abre la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola)
 2. Escribe **/disconnect**
 3. Vuelve a conectarte al mismo servidor, debería de funcionar sin problemas.
 
 ## Mis FPS están bloqueados en 60 ¿cómo los aumento?
 - Desactiva **Sync Every Frame** en las opciones gráficas del juego (lo mismo en el panel de tu GPU, figuraría como VSync o Sincronización Vertical).
-- [Abre la consola](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg) y escribe **/com_maxfps 125** (o el valor que quieras).
+- [Abre la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribe **/com_maxfps 125** (o el valor que quieras).
   - Es **MUY RECOMENDABLE** que límites con un valor de 1000/N. Por ejemplo: 1000/8 = 125, así que pondrás **/com_maxfps 125**
 
 ## Quiero conectar a mi propio servidor y no puedo!
