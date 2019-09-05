@@ -29,6 +29,13 @@
 ## ¿Cómo puedo iniciar el Modo Multijugador?
 - Como verás, al iniciar el **t5m.exe** se inicia el Modo Individual / Zombis. Si queres acceder al Modo Multijugador, deberás de leer esto: [How to switch to T5M Multiplayer](https://getrektby.us/viewtopic.php?f=6&t=187)
 
+## ¿Cómo puedo abrir la consola?
+- Una vez que hayas abierto el juego, ve a **SETTINGS** -> **GAME** -> **ENABLE CONSOLE: YES**
+  - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
+  - Pulsa la tecla <kbd>~</kbd> si tu teclado es QWERTY (US).
+  - Pulsa la tecla <kbd>'</kbd> si tu teclado es QWERTY (UK).
+    - En la mayoría de teclados, es [la tecla arriba del TAB / debajo del ESC](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg). :P 
+
 ## ¿Cómo puedo agregar amigos?
 - Ve a [getREKT - Friends](https://getrektby.us/friends.php) y escribe el nombre de usuario de la persona que quieras agregar.
 
