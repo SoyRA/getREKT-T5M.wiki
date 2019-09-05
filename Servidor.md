@@ -14,8 +14,6 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 
 ### Aviso
 - T5M no edita tus archivos del juego, así que puedes [tener el juego de Steam y T5M en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-tener-el-juego-de-steam-y-t5m-en-la-misma-carpeta) y no preocuparte por algún [tipo de ban](../wiki/Preguntas-Frecuentes#puedo-tener-vac-o-game-ban-por-usar-t5m).
-
-### Aviso
 - Deberás abrir el puerto que uses con el comando **net_port** (por defecto: 28960).
   - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a 28961, por ejemplo) o tendrás un conflicto entre ambos.
 - Puedes encontrar más información en el [Discord de getREKT](../../getREKT-T5M#enlaces-de-getrekt), revisando los **📌 MENSAJES FIJADOS** en los canales.
