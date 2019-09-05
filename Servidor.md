@@ -18,7 +18,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 ### Aviso
 - Deberás abrir el puerto que uses con el comando **net_port** (por defecto: 28960).
   - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a 28961, por ejemplo) o tendrás un conflicto entre ambos.
-- Puedes encontrar más información en el [Discord de getREKT](../getREKT-T5M#enlaces-de-getrekt), revisando los **📌 MENSAJES FIJADOS** en los canales.
+- Puedes encontrar más información en el [Discord de getREKT](#enlaces-de-getrekt), revisando los **📌 MENSAJES FIJADOS** en los canales.
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
