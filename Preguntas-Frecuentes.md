@@ -9,9 +9,7 @@
 
 ## ¿Necesito los DLC para jugar?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
-  - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
 - Puedes descargarlos desde [Steam](https://store.steampowered.com/app/42700/), [AlterWarez](https://dss0.cc/alterwarez/download/t5_all_dlcs.torrent), [MEGA](https://mega.nz/#F!YW5UFILQ!07E61S9kovbzanOkZHxWOA!9P4GgChA), [T5M DLC Store](http://t5dlc.rf.gd/) o [Tienda T5 DLC](https://idtech3.tk/CoD/T5/).
-  - Salvo Steam, el resto son para el juego en Inglés.
 
 ## ¿Qué idiomas puedo usar?
 - Deberían de funcionar todos, pero por ahora solo se ha verificado en **Inglés** y **Español**.
