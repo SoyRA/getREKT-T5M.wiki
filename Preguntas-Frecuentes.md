@@ -18,6 +18,8 @@
 
 ## ¿Puedo tener el juego de Steam y T5M en la misma carpeta?
 - Sí, dado que T5M no modifica ningún archivo del juego.
+- A partir de la actualización del 07/09/2019, puedes poner los DLC en la carpeta de getREKT.
+  - Si no tienes los DLC, podrás [descargarlos](#necesito-los-dlc-para-jugar) y ponerlos en dicha carpeta, evitando problemas con tu carpeta original.
 
 ## ¿Puedo tener VAC o Game Ban por usar T5M?
 - No, no corres riesgo alguno dado que T5M no modifica ningún archivo del juego.
