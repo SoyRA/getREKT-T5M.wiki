@@ -43,7 +43,8 @@ Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar 
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 
 ## Paso #01: Eliminar archivos innecesarios
-Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recursos y mejorando los tiempos de carga...además tendrás un servidor con un peso de ~1.00 GB.
+Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recursos y mejorando los tiempos de carga...además tendrás un servidor con un peso de ~1.00 GB.\
+&nbsp;&nbsp;\* Es muy probable que al iniciar el t5m.exe directamente (ya sea para actualizar o por error), te saldrá **EXE_CANNOT_FIND_ZONE** al finalizar (esto es porque va a iniciar el juego, y no encuentra los archivos necesarios...pero no afectará al servidor dedicado)
 
 - Deberás eliminar todos los archivos / carpetas, excepto:
 ```
