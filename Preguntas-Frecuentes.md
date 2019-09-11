@@ -30,6 +30,11 @@
 ## ¿Cómo puedo iniciar el Modo Multijugador?
 - Como verás, al iniciar el **t5m.exe** se inicia el Modo Individual / Zombis. Si queres acceder al Modo Multijugador, deberás de leer esto: [How to switch to T5M Multiplayer](https://getrektby.us/viewtopic.php?f=6&t=187)
 
+## ¿Se puede jugar de forma Offline? ¿Y LAN?
+- **Offline** / **Sin Internet**: Aún no esta disponible tal opción, así que deberías de esperar a que la implementen.
+  - O bien, usar [BGamer T5 LAN](../wiki/BGamer-T5-LAN), donde podrás jugar Sin Internet e incluso en LAN (física o virtual) al ZM y MP.
+- **LAN**: Mientras tengas Internet, podrás jugar en LAN (física o virtual) al ZM y MP.
+
 ## ¿Cómo puedo abrir la consola?
 - Una vez que hayas abierto el juego, ve a **SETTINGS** -> **GAME** -> **ENABLE CONSOLE: YES**
   - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
