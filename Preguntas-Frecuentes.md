@@ -6,6 +6,8 @@
   - [MEGA](https://mega.nz/#F!YW5UFILQ!07E61S9kovbzanOkZHxWOA?EXx1XQCR) (Inglés - Juego completo + DLC)
   - [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-black-ops-dlcs-zombies-multiplayer/) (Multilenguaje - Juego completo + DLC)
     * En este último debes leer, o terminarás descargando todos los idiomas (y posiblemente, se te instale en un idioma que no quieres).
+  - [Google Drive](https://drive.google.com/file/d/1bnj7Jdb8Q7DDbx-piuG-wSRx-IDdAE-r/view) (Español - Juego completo + DLC)
+    * Basado en la última versión de Steam.
 
 ## ¿Necesito los DLC para jugar?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
