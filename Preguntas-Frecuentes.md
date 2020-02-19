@@ -8,6 +8,8 @@
     * En este último debes leer, o terminarás descargando todos los idiomas (y posiblemente, se te instale en un idioma que no quieres).
   - [Google Drive](https://drive.google.com/file/d/1bnj7Jdb8Q7DDbx-piuG-wSRx-IDdAE-r/view) (Español - Juego completo + DLC)
     * Basado en la última versión de Steam.
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ESyrmJMkXFRFhYY6tzxCw04BsKvU8KK1i8yGunTzqgnMfg?e=hFQABO) (Español - Juego completo + DLC)
+    * Basado en la última versión de Steam.
 
 ## ¿Necesito los DLC para jugar?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
