@@ -65,7 +65,7 @@
 <p><sup>[1] El Lanzador de BGamer T5 LAN, archivo que se agregará y que no toca tus archivos del juego.<br>
 [2] <b>Archivo del juego original que se modificará!</b><br>
 [3] <b>Archivo del juego original que se modificará!</b><br>
-[4] Archivo que se agregará para el Servidor Dedicado, <b>puede ser que reemplace a un archivo original!</b><br>
+[4] Archivo para el Servidor Dedicado, <b>puede ser que reemplace a un archivo original!</b><br>
 [5] Carpeta de BGamer T5 LAN que tendrá tus datos de jugador, carpeta que se agregará y que no toca tus archivos del juego.<br>
 [6] Utilizado por BGamer T5 LAN, archivo que se agregará y que no toca tus archivos del juego.<br>
 [7] Utilizado por BGamer T5 LAN, archivo que se agregará y que no toca tus archivos del juego.<br>
@@ -78,8 +78,8 @@
 **[`^        VOLVER ARRIBA        ^`](#tabla-de-contenidos)**
 1. Ve a donde tienes el juego base (**\steamapps\common\Call of Duty Black Ops**) y haz una **copia de seguridad** de los archivos que se modificarán.
     - O bien, copia toda la carpeta del juego base a otro lugar (como `C:\Juegos\CoD BO`) y no tendrás que preocuparte por tus archivos del juego original...dado que necesitarás de los DLC.
-2. Descarga el [BGamer-T5-LAN.7z](https://mega.nz/#!Bp1XVATI!Kc2eHAEMoiNbWc0kBmHUJ9qNE2iqKuAO5o3509F1afw) ([Checkshum.md5](https://ybin.me/p/9c50302fe57f6c38#+dCZ9AXPfXcU09XZFkvkIcsnm/W+kCFurUhTQ1ZdiQ0=)) y extrae su contenido en donde tienes el CoD: BO.
-    - Originalmente lo puedes descargar en [CabConModding](https://cabconmodding.com/threads/call-of-duty-black-ops-1-bgamer-t5-lan-offline-client-v0-7.6446/), en mi caso le he sumado los .exe de la v0.1.1 y ya.
+2. Descarga el [BGamer-T5-LAN.7z](https://mega.nz/#!l5kT0ZBJ!Z95rR5zBeDUUixEKriE70Rb9Rkfziukz0vOpe6905Vc) ([Checkshum.md5](https://ybin.me/p/990a4ae5fc7b53c1#1aCfK+1EmQZZ2pOyOTIvK8GPPKi9z5GBcBR0CkGU6i0=)) y extrae su contenido en donde tienes el CoD: BO.
+    - Originalmente lo puedes descargar en [CabConModding](https://cabconmodding.com/threads/call-of-duty-black-ops-1-bgamer-t5-lan-offline-client-v0-7.6446/), en mi caso le he sumado los .exe y el dwkey.dat de la v0.1.1 y ya.
 3. Ejecuta el **bgt5launcher.exe** como administrador, la primera vez te saldrá un mensaje de que generó tu GameID (si todo está bien) y luego de darle a **Aceptar** tendrás el Launcher abierto.
 4. Escribe el nombre que quieres tener en **Nickname:**, luego en **Host IP:** pon la IP a la que quieras conectar (en caso de jugar solo, usa la tuya) y haz click en **Start Hostmode** (ya sea para jugar solo o en caso de que quieras ser el host).
 5. Haz click en **Singleplayer** para iniciar el SP / ZM o en **Multiplayer** para iniciar el MP.
