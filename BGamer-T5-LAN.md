@@ -1,7 +1,7 @@
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
 <b>-</b> <b>BGamer T5 LAN</b> modifica tus archivos del juego base, sigue leyendo para saber cuáles!<br>
-&nbsp;&nbsp;<b>*</b> La idea es que lo uses para jugar de forma <b>Offline + LAN</b> hasta que getREKT T5M implemente dicha posibilidad (la de jugar Offline).</p>
+&nbsp;&nbsp;<b>*</b> La idea es que lo uses para jugar de forma <b>Offline + LAN</b> hasta que <b>getREKT</b> implemente dicha posibilidad (la de jugar Offline) en <b>T5M</b>.</p>
 </blockquote>
 
 # BGamer (T5 LAN)
@@ -27,8 +27,9 @@
   - [¿Qué significa el GameID?](../wiki/BGamer-T5-LAN#qué-significa-el-gameid)
   - [¿Cómo puedo usar el Dedicated Server?](../wiki/BGamer-T5-LAN#cómo-puedo-usar-el-dedicated-server)
   - [¿Cómo puedo usar la Lista de Amigos?](../wiki/BGamer-T5-LAN#cómo-puedo-usar-la-lista-de-amigos)
-  - [¿Debo permitir el juego en el Firewall? ¿Y abrir los puertos?](../wiki/BGamer-T5-LAN#debo-permitir-el-juego-en-el-firewall-y-abrir-los-puertos)
+  - [¿Debo permitir el juego en el Firewall y abrir los Puertos?](../wiki/BGamer-T5-LAN#debo-permitir-el-juego-en-el-firewall-y-abrir-los-puertos)
   - [¿Cómo puedo guardar mis estadísticas?](../wiki/BGamer-T5-LAN#cómo-puedo-guardar-mis-estadísticas)
+  - [¿Por qué me sale un error diciendo "No tienes este mapa" si realmente tengo todos los mapas?](../wiki/BGamer-T5-LAN#por-qué-me-sale-un-error-diciendo-no-tienes-este-mapa-si-realmente-tengo-todos-los-mapas)
   - [Mi pregunta y/o problema no aparece ¿qué puedo hacer?](../wiki/BGamer-T5-LAN#mi-pregunta-yo-problema-no-aparece-qué-puedo-hacer)
 
 ## Archivos que se modificarán / agregarán
@@ -46,7 +47,7 @@
 <code>dwkey.dat</code><sup>[4]</sup>
 </li>
 <li>
-<code>bgData\</code><sup>[5]</sup>
+<code>bgData</code><sup>[5]</sup>
 </li>
 <li>
 <code>bgt5.dll</code><sup>[6]</sup>
@@ -58,7 +59,10 @@
 <code>steam_api.dll</code><sup>[8]</sup>
 </li>
 <li>
-<code>steamAPI.log</code><sup>[9]</sup>
+<code>bgset.ini</code><sup>[9]</sup>
+</li>
+<li>
+<code>steamAPI.log</code><sup>[10]</sup>
 </li>
 </li>
 </ul>
@@ -70,17 +74,18 @@
 [6] Utilizado por BGamer T5 LAN, archivo que se agregará y que no toca tus archivos del juego.<br>
 [7] Utilizado por BGamer T5 LAN, archivo que se agregará y que no toca tus archivos del juego.<br>
 [8] <b>Archivo del juego original que se modificará!</b><br>
-[9] Archivo generado tras iniciar el juego o el servidor dedicado, creo que es obvio que no afectará al juego y que puedes borrarlo una vez cerrado BGamer T5 LAN.<br>
-&nbsp;&nbsp;<b>*</b> Ten en cuenta que se agregarán y/o editarán otros archivos/carpetas, como el <b>main\server.cfg</b> y la carpeta <b>players</b>.</sup></p>
+[9] Utilizado por BGamer T5 LAN, archivo que se agregará y que no toca tus archivos del juego.<br>
+[10] Archivo generado tras iniciar el juego o el servidor dedicado, y que no toca tus archivos del juego.<br>
+&nbsp;&nbsp;<b>*</b> Ten en cuenta que se agregarán y/o editarán otros archivos/carpetas, como el <code>main\server.cfg</code> y la carpeta <code>players</code>.</sup></p>
 
 
 ## Proceso de Instalación
 **[`^        VOLVER ARRIBA        ^`](#tabla-de-contenidos)**
-1. Ve a donde tienes el juego base (**\steamapps\common\Call of Duty Black Ops**) y haz una **copia de seguridad** de los archivos que se modificarán.
+1. Ve a donde tienes el juego base (`steamapps\common\Call of Duty Black Ops`) y haz una **copia de seguridad** de los archivos que se modificarán.
     - O bien, copia toda la carpeta del juego base a otro lugar (como `C:\Juegos\CoD BO`) y no tendrás que preocuparte por tus archivos del juego original...dado que necesitarás de los DLC.
 2. Descarga el [BGamer-T5-LAN.7z](https://mega.nz/#!l5kT0ZBJ!Z95rR5zBeDUUixEKriE70Rb9Rkfziukz0vOpe6905Vc) ([Checkshum.md5](https://ybin.me/p/990a4ae5fc7b53c1#1aCfK+1EmQZZ2pOyOTIvK8GPPKi9z5GBcBR0CkGU6i0=)) y extrae su contenido en donde tienes el CoD: BO.
     - Originalmente lo puedes descargar en [CabConModding](https://cabconmodding.com/threads/call-of-duty-black-ops-1-bgamer-t5-lan-offline-client-v0-7.6446/), en mi caso le he sumado los .exe y el dwkey.dat de la v0.1.1 y ya.
-3. Ejecuta el **bgt5launcher.exe** como administrador, la primera vez te saldrá un mensaje de que generó tu GameID (si todo está bien) y luego de darle a **Aceptar** tendrás el Launcher abierto.
+3. Ejecuta el `bgt5launcher.exe` como administrador, la primera vez te saldrá un mensaje de que generó tu GameID (si todo está bien) y luego de darle a **Aceptar** tendrás el Launcher abierto.
 4. Escribe el nombre que quieres tener en **Nickname:**, luego en **Host IP:** pon la IP a la que quieras conectar (en caso de jugar solo, usa la tuya) y haz click en **Start Hostmode** (ya sea para jugar solo o en caso de que quieras ser el host).
 5. Haz click en **Singleplayer** para iniciar el SP / ZM o en **Multiplayer** para iniciar el MP.
     - La opción de **Dedicated Server** es para el MP y es muy raro que la quieras usar.
@@ -112,7 +117,7 @@
 ## Unirse a una partida
 **[`^        VOLVER ARRIBA        ^`](#tabla-de-contenidos)**
 - **MODO MULTIJUGADOR**
-  - Haz click en **Amigos** ve a la pestaña **INVITACIONES DE JUEGO**.
+  - Haz click en **Amigos** y ve a la pestaña **INVITACIONES DE JUEGO**.
   - Espera a que el Host te invite a la partida, no te aparecerá nada pero si un botón que dice **Aceptar invitación de juego** (el cual presionarás).
   - Listo, si todo esta bien verás que estas dentro de la partida del Host.
 - **MODO ZOMBIS**
@@ -151,12 +156,25 @@
 - Sólo el host puede ver en su lista de amigos a todos los jugadores que están conectados al servidor.
   - Los Clientes se añaden automáticamente.
 
-### ¿Debo permitir el juego en el Firewall? ¿Y abrir los puertos?
+### ¿Debo permitir el juego en el Firewall y abrir los Puertos?
 - Obviamente si, pero en la mayoría de casos solo es suficiente con permitir el juego en el Firewall y listo.
 
 ### ¿Cómo puedo guardar mis estadísticas?
 - Debes conservar la carpeta **bgData** y el archivo **bgset.ini** (por el **GameID**).
   - También puede interesarte la carpeta **players** porque estará tu configuración gráfica, sonido, controles, partidas guardadas, etc.
+
+### ¿Por qué me sale un error diciendo "No tienes este mapa" si realmente tengo todos los mapas?
+- Si te aparece [este error](https://i.imgur.com/P58m5JQ.png) en el **Multiplayer** solamente al jugar en **PARTIDA PRIVADA**, haz esto:
+  - Cierra el juego y el Launcher.
+  - Vuelve a iniciar el Launcher y asegurate de que tu **GameID** es de 10 digitos (ni más ni menos).
+  - Luego haz click en **Start Hostmode** y luego en **Dedicated Server**.
+    - Dale a Aceptar al cartel de Info que te saldrá.
+  - Una vez iniciado el servidor, escribe `map mp_nuked`.
+  - Ahora haz click en **Multiplayer**, vete a **JUGAR** y luego a **EXPLORAR SERVIDORES**.
+  - Se supone que veas tu servidor, únete y espera a que cargue.
+    -  Reinicia los **Filtros** y dale a **Actualizar** en caso de que no aparezca.
+  - Una vez cargado, elige una clase y listo.
+    - Ya puedes **ABANDONAR PARTIDA** y todo funcionará bien a partir de ahora.
 
 ### Mi pregunta y/o problema no aparece ¿qué puedo hacer?
 - Chico, he escrito esto para que lo usen temporalmente y eso...no esperes mucho. :c
