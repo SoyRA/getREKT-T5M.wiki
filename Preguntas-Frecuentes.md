@@ -1,3 +1,7 @@
+## ¿Donde puedo descargar la última versión de T5M?
+- Descarga el **[t5m.exe](https://cdn.discordapp.com/attachments/624625601331986432/624625631673712650/t5m.exe)** para obtener siempre la última versión.
+  - Quizás debas visitar el **[Discord de getREKT](../blob/master/README.md#enlaces-de-getrekt)** por si hay un link nuevo y yo no lo he actualizado. :P 
+
 ## ¿Qué versiones del juego puedo usar?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/42700/).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
@@ -7,9 +11,9 @@
   - [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-black-ops-dlcs-zombies-multiplayer/) (Multilenguaje - Juego completo + DLC)
     * En este último debes leer, o terminarás descargando todos los idiomas (y posiblemente, se te instale en un idioma que no quieres).
   - [Google Drive](https://drive.google.com/file/d/1bnj7Jdb8Q7DDbx-piuG-wSRx-IDdAE-r/view) (Español - Juego completo + DLC)
-    * Basado en la última versión de Steam.
+    * [Mirror 1](https://drive.google.com/file/d/1Zbp_-lYrqHl1itrrfQXuUarYSV6SN9-V/view) - [Mirror 2](https://drive.google.com/file/d/1Ti7ZKDgr-rj_OfLUqZGT00mtuNkEgq8t/view) - [Mirror 3](https://drive.google.com/file/d/1BHuj3--YmmMOsoP4qMRWeIX48jlZl4iZ/view) - Basado en la última versión de Steam.
   - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ESyrmJMkXFRFhYY6tzxCw04BsKvU8KK1i8yGunTzqgnMfg?e=hFQABO) (Español - Juego completo + DLC)
-    * Basado en la última versión de Steam.
+    * [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ERnt5eXqD7VKhBXdWg4-uxEBS6PNVqUjdVxwDeMhJu2EKw?e=DjX7VA) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EXueKOPBFlFCvUGmdnmm-xIBDWxbyFJ5IUgzORBeCF8zhg?e=PnahZa) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Eclv6ura-AdMlrey-paFgJwBZ06cFEqH-E15j_NIYT_wJg?e=aMwlMJ) - Basado en la última versión de Steam.
 
 ## ¿Necesito los DLC para jugar?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
@@ -27,12 +31,17 @@
 - No, no corres riesgo alguno dado que T5M no modifica ningún archivo del juego.
 
 ## ¿Qué modos soporta T5M?
-- Un jugador (SP | Solo)
-- Zombis (ZM | Solo - Partida Privada - Matchmaking)
-- Multijugador (MP | Partida Privada - Servidor Dedicado)
+- [SP] Un jugador (Solo)
+- [ZM] Zombis (Solo - Partida Privada - Matchmaking)
+- [MP] Multijugador (Instrucción - Partida Privada - Servidor Dedicado)
 
 ## ¿Cómo puedo iniciar el Modo Multijugador?
-- Como verás, al iniciar el **t5m.exe** se inicia el Modo Individual / Zombis. Si queres acceder al Modo Multijugador, deberás de leer esto: [How to switch to T5M Multiplayer](https://getrektby.us/viewtopic.php?f=6&t=187)
+1. Crea un acceso directo de tu `t5m.exe`.
+2. Dale click derecho, haz click en **Propiedades** y ponte en la pestaña **Acceso directo**.
+3. Al final de **Destino**, agrega un espacio y pon `-mp`.
+    - Por ejemplo: `C:\Juegos\getREKT\t5m.exe -mp` o `"C:\Juegos\CoD BO\getREKT\t5m.exe" -mp`.
+4. Dale click en **Aplicar** y luego en **Aceptar**.
+5. Inicia este acceso directo para iniciar el **Multijugador**.
 
 ## ¿Se puede jugar de forma Offline? ¿Y LAN?
 - **Offline** / **Sin Internet**: Aún no esta disponible tal opción, así que deberías de esperar a que la implementen.
@@ -40,7 +49,7 @@
 - **LAN**: Mientras tengas Internet, podrás jugar en LAN (física o virtual) al ZM y MP.
 
 ## ¿Cómo puedo abrir la consola?
-- Una vez que hayas abierto el juego, ve a **SETTINGS** -> **GAME** -> **ENABLE CONSOLE: YES**
+- Una vez que hayas abierto el juego, ve a **AJUSTES** -> **PARTIDA** -> **ACTIVAR CONSOLA: SÍ**.
   - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
   - Pulsa la tecla <kbd>~</kbd> si tu teclado es QWERTY (US).
   - Pulsa la tecla <kbd>'</kbd> si tu teclado es QWERTY (UK).
@@ -48,27 +57,28 @@
 
 ## ¿Cómo puedo agregar amigos?
 - Ve a [getREKT - Friends](https://getrektby.us/friends.php) y escribe el nombre de usuario de la persona que quieras agregar.
+  - Dicha persona tendrá que aceptarte en esa misma página, y quizás deban reiniciar el juego.
 
 ## ¿Puedo usar LinkerMod?
 - Si, sigue está guía: [Installing LinkerMod](https://getrektby.us/viewtopic.php?f=6&t=190)
 
 ## ¿Qué significan estos archivos de T5M?
-- **t5m.exe** : El lanzador, es el archivo que tendrás que iniciar para poder jugar en T5M.
-- **caches.xml** : El archivo que dice si tienes (o no) el T5M actualizado (si lo eliminas, se volverá a verificar y descargar (en caso de ser necesario) los archivos de T5M).
-- **credentials.ini** : Tu usuario y contraseña, no lo compartas con nadie (si lo eliminas, se te pedirá tu usuario y contraseña la próxima vez que inicies T5M).
-- **t5m.ini** : Específica donde esta tu CoD: BO (si lo eliminas, se te preguntará donde tienes el juego instalado la próxima vez que inicies T5M).
+- `t5m.exe` : El lanzador, es el archivo que tendrás que iniciar para poder jugar en T5M.
+- `caches.xml` : El archivo que dice si tienes (o no) el T5M actualizado (si lo eliminas, se volverá a verificar y descargar (en caso de ser necesario) los archivos de T5M).
+- `credentials.ini` : Tu usuario y contraseña, no lo compartas con nadie (si lo eliminas, se te pedirá tu usuario y contraseña la próxima vez que inicies T5M).
+- `t5m.ini` : Específica donde esta tu CoD: BO (si lo eliminas, se te preguntará donde tienes el juego instalado la próxima vez que inicies T5M).
 
 ## ¿Cómo puedo reparar/verificar mis archivos de juego?
 - La única forma es que tengas el juego comprado en Steam, y que leas esto: [Verificar la integridad de los archivos del juego](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335&l=spanish) (y puede que debas, primero, [Borrar caché de descarga](https://support.steampowered.com/kb_article.php?ref=3134-TIAL-4638&l=spanish)).
   - Por ahora T5M no tiene alguna opción para verificar y descargar los archivos del juego base, DLC, etc.
 
 ## ¿Cómo puedo reparar/verificar mis archivos de T5M?
-- Elimina el archivo **caches.xml**
-- Descarga la última versión del [t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe)
-- Ejecuta el **t5m.exe** como administrador y listo.
+- Elimina el archivo `caches.xml`.
+- Descarga la última versión del **[t5m.exe](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-%C3%BAltima-versi%C3%B3n-de-t5m)**.
+- Ejecuta el `t5m.exe` como administrador y listo.
 
 ## ¿Puedo tener Cliente y Servidor en la misma carpeta?
-- Si, dado que se usará el **t5m.exe** y este (al igual que el resto de archivos de T5M) están en una carpeta separada.
+- Si, dado que se usará el `t5m.exe` y este (al igual que el resto de archivos de T5M) están en una carpeta separada.
 
 ## ¿Cómo puedo desbloquear todo en el SP / ZM?
 - Inicia el juego y aparecerás en el menú principal, donde notarás que estás amarrado a una silla.
@@ -82,7 +92,7 @@
 
 ## ¿Cómo puedo desbloquear todo en el MP?
 - Jugando, dado que (por ahora) no hay un Unlock All. :c!
-  - Pero puedes intentar [abriendo la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribiendo `/statsetbyname rank 49; statsetbyname rankxp 999999999; statsetbyname plevel 15; statsetbyname codpoints 2500000; updategamerprofile; uploadstats` para desbloquear casi todo (pero es posible que no se guarde).
+  - Pero puedes intentar [abriendo la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribiendo `statsetbyname rank 49; statsetbyname rankxp 999999999; statsetbyname plevel 15; statsetbyname codpoints 2500000; updategamerprofile; uploadstats` para desbloquear casi todo (pero es posible que no se guarde).
 
 ## He sido baneado del servidor de X ¿Cuál es su sitio web?
 - Los usuarios de getREKT, especialmente el personal y los administradores, no están afiliados o son responsables de ningún servidor en el juego. Sólo el propietario del servidor o el clan que lo aloja es responsable de las acciones que se lleven a cabo en él. Para ponerse en contacto con ellos en caso de un ban o algo más, intente encontrar el sitio web o Discord específico del servidor y no pida ayuda aquí.
