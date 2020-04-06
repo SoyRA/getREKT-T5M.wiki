@@ -26,7 +26,7 @@
 - Es probable que tus estadísticas estén corruptas, prueba con otro PC / Conexión y si eso no funciona, pide que tus estadísticas se restablezcan.
 
 ## Inicio T5M y me sale: There is an important update available. (...)
-- Descarga la última versión del **[t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe)**.
+- Descarga la última versión del **[t5m.exe](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-%C3%BAltima-versi%C3%B3n-de-t5m)**.
 
 ## Unable to open data/.keep for writing.
 - Cierra el `t5m.exe` completamente.
