@@ -12,7 +12,7 @@
   - [Unirse a una partida](../wiki/Cliente#unirse-a-una-partida)
 - [Servidor](../wiki/Servidor)
   - [Requisitos](../wiki/Servidor#requisitos)
-  - [Aviso](../wiki/Servidor#aviso)
+    - [Aviso](../wiki/Servidor#aviso)
   - [Proceso de Instalación](../wiki/Servidor#proceso-de-instalaci%C3%B3n)
   - [Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)
   - [Optimizar Servidor](../wiki/Servidor#optimizar-servidor)
