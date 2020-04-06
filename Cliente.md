@@ -16,7 +16,7 @@
 1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)**.
     - Quizás debas instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/es-ar/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-us/download/details.aspx?id=8109)** (`DXSETUP.exe`) desde la carpeta `Redist`.
 2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Black Ops`) y crea una carpeta llamada `getREKT`.
-3. Descarga el **[t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe)** y muevelo a la carpeta `getREKT` que has creado.
+3. Descarga el **[t5m.exe](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-%C3%BAltima-versi%C3%B3n-de-t5m)** y muevelo a la carpeta `getREKT` que has creado.
 4. Ejecuta `t5m.exe` como administrador y espera a que se descarguen todos los archivos necesarios.
 5. Selecciona la carpeta donde tienes el juego base instalado.
 6. Escribe tu usuario y contraseña que has usado al registrarte en [getREKT](https://getrektby.us/).
