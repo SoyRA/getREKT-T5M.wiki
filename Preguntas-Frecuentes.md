@@ -48,6 +48,12 @@
   - O bien, usar [BGamer T5 LAN](../wiki/BGamer-T5-LAN), donde podrás jugar Sin Internet e incluso en LAN (física o virtual) al ZM y MP.
 - **LAN**: Mientras tengas Internet, podrás jugar en LAN (física o virtual) al ZM y MP.
 
+## ¿Debo abrir los puertos?
+- Si tienes problemas para unirte a una partida (o que los demás se unan a la tuya), deberás abrir estos puertos en **TCP** y **UDP**:
+  - Para el **Zombis**: `3074`
+  - Para el **Multijugador**: `28960`
+    - Puedes revisar el puerto en uso [abriendo la consola](../wiki/Preguntas-Frecuentes#cómo-puedo-abrir-la-consola) y escribiendo `net_port`.
+
 ## ¿Cómo puedo abrir la consola?
 - Una vez que hayas abierto el juego, ve a **AJUSTES** -> **PARTIDA** -> **ACTIVAR CONSOLA: SÍ**.
   - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
@@ -59,8 +65,16 @@
 - Ve a [getREKT - Friends](https://getrektby.us/friends.php) y escribe el nombre de usuario de la persona que quieras agregar.
   - Dicha persona tendrá que aceptarte en esa misma página, y quizás deban reiniciar el juego.
 
-## ¿Puedo usar LinkerMod?
-- Si, sigue está guía: [Installing LinkerMod](https://getrektby.us/viewtopic.php?f=6&t=190)
+## ¿Cómo puedo usar LinkerMod?
+1. Descarga el **[LinkerMod](https://github.com/Nukem9/LinkerMod/releases)** (`game_mod.zip`).
+2. Extrae las carpetas `bin`, `main` y `zone` en donde tengas el juego base.
+    - La carpeta del juego base, **NO** la carpeta de getREKT.
+3. Descarga el **[T5M Link Helper](https://getrektby.us/download/file.php?id=13)** y extrae su `t5m_link_helper.exe` en la carpeta donde tengas getREKT.
+    - La carpeta de getREKT, **NO** la carpeta del juego base.
+4. Inicia el `t5m_link_helper.exe` y este se encargará de crear los Enlaces Simbólicos necesarios.
+    - Usará la carpeta `mods` y `players` de tu juego base, tenlo en cuenta.
+5. Una vez finalizado (y suponiendo que salió todo bien), podrás iniciar el acceso directo `T5M LinkerMod` para estar ejecutando T5M con LinkerMod.
+    - Obviamente, los mods los instalarás en la carpeta `mods`.
 
 ## ¿Qué significan estos archivos de T5M?
 - `t5m.exe` : El lanzador, es el archivo que tendrás que iniciar para poder jugar en T5M.
