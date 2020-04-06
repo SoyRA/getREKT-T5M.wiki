@@ -1,39 +1,40 @@
 ## Requisitos
-Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para poder tener T5M y que este funcione sin problemas.
-
+- **Lee antes de hacer, así no cometerás errores.**
 - Conexión a Internet.
-- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25).
-  - Bastante útil para cuando debas editar los archivos archivos .bat y .cfg de más abajo.
+- Una copia del **[Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)**.
+  - Los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar) no son obligatorios, a menos que quieras jugar algo de un DLC.
+- Permitir `t5m.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
+- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
+  - Bastante útil para cuando debas editar los archivos archivos `.bat` y `.cfg` de más abajo.
 - Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=27).
-  - Bastante útil para que sepas cual es el archivo .bat y .cfg :P 
-- Una copia del [Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar) (no es obligatorio los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar) para tener T5M).
-  - Además del [Visual C++ 2010 Redistributable](https://www.microsoft.com/es-ar/download/details.aspx?id=5555) y [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-us/download/details.aspx?id=8109) que vienen con el juego de Steam (y se instalan si has iniciado el juego por Steam tras instalar / verificar el juego).
+  - Bastante útil para que sepas cual es el archivo `.bat` y `.cfg`. :P 
 - [Abrir los puertos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
-- Permitir **t5m.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
-- Leer todo para no cometer errores, preferiblemente leer (y comprender) antes de hacer.
 
 ### Aviso
-- T5M no edita tus archivos del juego, así que puedes [tener el juego de Steam y T5M en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-tener-el-juego-de-steam-y-t5m-en-la-misma-carpeta) y no preocuparte por algún [tipo de ban](../wiki/Preguntas-Frecuentes#puedo-tener-vac-o-game-ban-por-usar-t5m).
-- Deberás abrir el puerto que uses con el comando **net_port** (por defecto: 28960).
-  - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a 28961, por ejemplo) o tendrás un conflicto entre ambos.
+- T5M no edita tus archivos del juego, así que puedes [tener el juego de Steam y T5M en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-tener-el-juego-de-steam-y-t5m-en-la-misma-carpeta) y no preocuparte por [algún tipo de ban](../wiki/Preguntas-Frecuentes#puedo-tener-vac-o-game-ban-por-usar-t5m).
+- Quizás debas desactivar el Antivirus temporalmente para luego agregar el `t5m.exe` a la lista de permitidos.
+  - Algunas detecciones son porque el archivo puede auto-actualizarse, pero también por una librería XML que utiliza el mismo (o sea, son falsos positivos).
+- Revisá **[qué puertos](../wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)** debes abrir.
+  - Si tienes Cliente y Servidor en la misma red, deberás cambiar el puerto en el servidor (a **28961**, por ejemplo) o tendrás un conflicto entre ambos.
 - Puedes encontrar más información en el [Discord de getREKT](../../getREKT-T5M#enlaces-de-getrekt), revisando los **📌 MENSAJES FIJADOS** en los canales.
 
 ## Proceso de Instalación
-Suponiendo que ya tienes el juego base y sus DLCs (opcional)...puedes continuar leyendo. :P 
-
-1. Ve a donde tienes el juego base (**\steamapps\common\Call of Duty Black Ops**) y crea una carpeta llamada **getREKT**.
-2. Descarga el [t5m.exe](https://cdn.discordapp.com/attachments/567732083305218052/584071857070800905/t5m.exe) y muevelo a la carpeta **getREKT** que has creado.
-3. Ejecuta **t5m.exe** como administrador y espera a que descarguen todos los archivos necesarios.
-4. Selecciona la carpeta donde tienes el juego base instalado (**\steamapps\common\Call of Duty Black Ops**).
-5. Si pide tu usuario y contraseña de getREKT, cancelalo.
-6. Descarga el **[Start-MP-Server.bat](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/Start-MP-Server.bat)** y muevelo a la carpeta **getREKT** que has creado (**\steamapps\common\Call of Duty Black Ops\getREKT**).
-7. Descarga el **[MP-Server.cfg](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/main/MP-Server.cfg)** y muevelo a la carpeta **main** (puede ser que debas crearla) dentro de **getREKT** (**\steamapps\common\Call of Duty Black Ops\getREKT\main**).
-8. Ponte a leer la parte de [Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado).
-9. Listo, ahora te toca iniciar el **Start-MP-Server.bat** tras haber configurado todo.
+1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)**.
+    - Quizás debas instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/es-ar/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-us/download/details.aspx?id=8109)** (`DXSETUP.exe`) desde la carpeta `Redist`.
+2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Black Ops`) y crea una carpeta llamada `getREKT`.
+3. Descarga el **[t5m.exe](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-%C3%BAltima-versi%C3%B3n-de-t5m)** y muevelo a la carpeta `getREKT` que has creado.
+4. Ejecuta `t5m.exe` como administrador y espera a que se descarguen todos los archivos necesarios.
+5. Selecciona la carpeta donde tienes el juego base instalado.
+6. Si pide tu usuario y contraseña de getREKT, cancelalo.
+    - Debido a que no es necesario.
+7. Descarga el **[Start-MP-Server.bat](../blob/master/Servidor/MP/Start-MP-Server.bat)** y muevelo a la carpeta `getREKT`.
+8. Descarga el **[MP-Server.cfg](../blob/master/Servidor/MP/main/MP-Server.cfg)** y muevelo a la carpeta `main` (puede ser que debas crearla) dentro de `getREKT`.
+9. Ponte a leer la parte de **[Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)**.
+10. Listo, ahora te toca iniciar el `Start-MP-Server.bat` tras haber configurado todo.
 
 ## Configuración del Servidor Dedicado
-- Editar el **Start-MP-Server.bat** a gusto.
-- Editar el **MP-Server.cfg** que se encuentra en la carpeta **main** a gusto.
+- Editar el `Start-MP-Server.bat` a gusto.
+- Editar el `MP-Server.cfg` que se encuentra en la carpeta `main` a gusto.
 - Puedes eliminar algunos archivos para ahorrar bastante espacio, y al mismo tiempo mejorar el servidor (dado que usará lo justo y necesario), lee la parte de [Optimizar Servidor](../wiki/Servidor#Optimizar-Servidor) para más información.
   - Obviamente, no podrás jugar si eliminas todo eso...así que puedes crear una copia de tu juego para usarla como servidor ([elimina tu t5m.ini](../wiki/Preguntas-Frecuentes#qué-significan-estos-archivos-de-t5m) o edítalo para marcar la nueva ruta donde esta tu servidor).
 
@@ -123,7 +124,7 @@ Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recu
 ```
 
 ## Paso #02: Agregar / Editar algunos comandos en el .CFG y .BAT
-- Los archivos que vas a editar, son: **[MP-Server.cfg](https://github.com/SoyRA/getREKT-T5M/blob/master/Servidor/MP/main/MP-Server.cfg)**.
+- Los archivos que vas a editar, son: **[MP-Server.cfg](../blob/master/Servidor/MP/main/MP-Server.cfg)**.
 
 <blockquote>
 <p>⚠️ Aviso<br>
