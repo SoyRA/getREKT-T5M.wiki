@@ -75,6 +75,7 @@
     - Usará la carpeta `mods` y `players` de tu juego base, tenlo en cuenta.
 5. Una vez finalizado (y suponiendo que salió todo bien), podrás iniciar el acceso directo `T5M LinkerMod` para estar ejecutando T5M con LinkerMod.
     - Obviamente, los mods los instalarás en la carpeta `mods`.
+      - Un buen mod para probar es el **[BO1-Reimagined](BO1-Reimagined.zip)** (`BO1-Reimagined.zip`), el cual extraerás el contenido de su carpeta `mods` en tu carpeta `mods`.
 
 ## ¿Qué significan estos archivos de T5M?
 - `t5m.exe` : El lanzador, es el archivo que tendrás que iniciar para poder jugar en T5M.
