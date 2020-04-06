@@ -128,7 +128,7 @@ Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recu
 
 <blockquote>
 <p>⚠️ Aviso<br>
-Algunas opciones puede que ya no existan y/o funcionen, y que la información pueda no ser compatible con T5 (o estar en lo correcto), te recomiendo probar tu servidor antes de seguir modificando.</p>
+<b>-</b> Algunas opciones puede que ya no existan y/o funcionen, y que la información pueda no ser compatible con T5 (o estar en lo correcto), te recomiendo probar tu servidor antes de seguir modificando.</p>
 </blockquote>
 
 ### MP-Server.cfg
@@ -143,10 +143,10 @@ set g_logSync "0"
 set logfile "0"
 set sv_log_damage "0"
 set sv_connectTimeout "80"
-set sv_maxclients "18" // Si con 10 jugadores hay pérdida de rendimiento: vas a limitarlo a 10 ¿verdad? :P 
+set sv_maxclients "10" // Si con 11 jugadores hay pérdida de rendimiento: vas a limitarlo a 10 ¿verdad? :P 
 set g_pregame_enabled "0"
 set sv_voice "0"
-set sv_voiceQuality "7"
+set sv_voiceQuality "0"
 set g_inactivity "120"
 set sv_timeout "10"
 set sv_zombietime "2"
