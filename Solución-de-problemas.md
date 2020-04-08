@@ -12,6 +12,15 @@
 - Prueba en tener el juego y T5M en otra carpeta además de `C:\Users` o `C:\Program Files`. Es recomendado que tengas tu propia carpeta `C:\Juegos`.
   - Algo como: `C:\Juegos\CoD BO` para el juego base y `C:\Juegos\CoD BO\getREKT` para el T5M.
 
+## IShellItem::GetDisplayName failed. HRESULT = 0x80070057
+- Si el error te aparece tras seleccionar la carpeta del juego base, entonces deberás de generar tu propio `t5m.ini` en la carpeta `getREKT`.
+  - No olvides de reemplazar `C:\Juegos\CoD BO` por la ruta donde tenes el **Juego Base**.
+```ini
+[Core]
+GamePath=C:\Juegos\CoD BO
+
+```
+
 ## Inicio el juego y la pantalla se queda en negro
 - Puede deberse a varias razones:
   - Una mala instalación de T5M, [lee las instrucciones al completo](../wiki/Cliente).
