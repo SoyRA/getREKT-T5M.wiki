@@ -1,6 +1,8 @@
 ## ¿Donde puedo descargar la última versión de T5M?
 - Descarga el **[t5m.exe](https://cdn.discordapp.com/attachments/624625601331986432/624625631673712650/t5m.exe)** para obtener siempre la última versión.
   - Quizás debas visitar el **[Discord de getREKT](../blob/master/README.md#enlaces-de-getrekt)** por si hay un link nuevo y yo no lo he actualizado. :P 
+- La otra opción es descargar el **[getREKT-T5M-13b4d1a-dirty-63.7z](https://drive.google.com/file/d/1wmKWIMsyWahqHNnUlR-49hQ4DQaRHEWp/view)** (la contraseña es `rekt`).
+  - Actualizado al 01/03/2020 a las 19:10 (UTC -3)...quizás te sirva de algo, pero no será la solución definitiva a tus problemas. Además de que necesitas de programas como [WinRAR](https://www.winrar.es/) o [7-Zip](https://www.7-zip.org/) para extraerlo.
 
 ## ¿Qué versiones del juego puedo usar?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/42700/).
