@@ -12,8 +12,8 @@
   - [MEGA](https://mega.nz/#F!YW5UFILQ!07E61S9kovbzanOkZHxWOA?EXx1XQCR) (Inglés - Juego completo + DLC)
   - [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-black-ops-dlcs-zombies-multiplayer/) (Multilenguaje - Juego completo + DLC)
     * En este último debes leer, o terminarás descargando todos los idiomas (y posiblemente, se te instale en un idioma que no quieres).
-  - [Google Drive](https://drive.google.com/file/d/1bnj7Jdb8Q7DDbx-piuG-wSRx-IDdAE-r/view) (Español - Juego completo + DLC)
-    * [Mirror 1](https://drive.google.com/file/d/1Zbp_-lYrqHl1itrrfQXuUarYSV6SN9-V/view) - [Mirror 2](https://drive.google.com/file/d/1Ti7ZKDgr-rj_OfLUqZGT00mtuNkEgq8t/view) - [Mirror 3](https://drive.google.com/file/d/1BHuj3--YmmMOsoP4qMRWeIX48jlZl4iZ/view) - Basado en la última versión de Steam.
+  - [Google Drive](https://drive.google.com/file/d/1Z55bIQKQ3Rwh6UfQUfMX4M8zZAl3S1nj/view) (Español - Juego completo + DLC)
+    * [Mirror 1](https://drive.google.com/file/d/1Fmumc-xiyP97x6Alb7Rm2-zIW7jEA9QK/view) - [Mirror 2](https://drive.google.com/file/d/1PQyEoRvwiAzd8GJPV6RT_R77-4R1xVsa/view) - [Mirror 3](https://drive.google.com/file/d/1cxbyxjFRwWgWbMeAafezrz1UGNqcyfe4/view) - Basado en la última versión de Steam.
   - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ESyrmJMkXFRFhYY6tzxCw04BsKvU8KK1i8yGunTzqgnMfg?e=hFQABO) (Español - Juego completo + DLC)
     * [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ERnt5eXqD7VKhBXdWg4-uxEBS6PNVqUjdVxwDeMhJu2EKw?e=DjX7VA) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EXueKOPBFlFCvUGmdnmm-xIBDWxbyFJ5IUgzORBeCF8zhg?e=PnahZa) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Eclv6ura-AdMlrey-paFgJwBZ06cFEqH-E15j_NIYT_wJg?e=aMwlMJ) - Basado en la última versión de Steam.
 
