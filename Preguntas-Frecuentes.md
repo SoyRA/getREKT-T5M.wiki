@@ -14,8 +14,8 @@
     * En este último debes leer, o terminarás descargando todos los idiomas (y posiblemente, se te instale en un idioma que no quieres).
   - [Google Drive](https://drive.google.com/file/d/1Z55bIQKQ3Rwh6UfQUfMX4M8zZAl3S1nj/view) (Español - Juego completo + DLC)
     * [Mirror 1](https://drive.google.com/file/d/1Fmumc-xiyP97x6Alb7Rm2-zIW7jEA9QK/view) - [Mirror 2](https://drive.google.com/file/d/1PQyEoRvwiAzd8GJPV6RT_R77-4R1xVsa/view) - [Mirror 3](https://drive.google.com/file/d/1cxbyxjFRwWgWbMeAafezrz1UGNqcyfe4/view) - Basado en la última versión de Steam.
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ESyrmJMkXFRFhYY6tzxCw04BsKvU8KK1i8yGunTzqgnMfg?e=hFQABO) (Español - Juego completo + DLC)
-    * [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ERnt5eXqD7VKhBXdWg4-uxEBS6PNVqUjdVxwDeMhJu2EKw?e=DjX7VA) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EXueKOPBFlFCvUGmdnmm-xIBDWxbyFJ5IUgzORBeCF8zhg?e=PnahZa) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Eclv6ura-AdMlrey-paFgJwBZ06cFEqH-E15j_NIYT_wJg?e=aMwlMJ) - Basado en la última versión de Steam.
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWyPhsiZl7hKkFi6eM7QKjABne4yR-rtYLn0VBdlRwPN8g?e=aaP1cg) (Español - Juego completo + DLC)
+    * [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETK9q673hXxBoqgeUx5DeB8BgAKmTvWnStkKKhEecrI7iA?e=kyZeBY) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EU3297XPI8lMtCwhjWb-yL4BHtT1hJsotG5fRGJ4wn2Ydw?e=ZH5SGJ) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EQurqpaQmtFFkyzj_1dVZO8BS0U2wuPdXQ8L5a2qs0DI_g?e=UI10y0) - Basado en la última versión de Steam.
 
 ## ¿Necesito los DLC para jugar?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
