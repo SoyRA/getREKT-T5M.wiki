@@ -1,6 +1,23 @@
-## Couldn't load library: binkw22.dll
+## An error (7) while checking the bootstrapper version.
+- Verifica si puedes acceder a [https://t5m.getrektby.us](https://t5m.getrektby.us).
+  - En caso de que si, entonces verifica de permitir el `t5m.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
+  - En caso de que no, hay algo bloqueando la conexión (suponiendo que no hay reportes de que haya una caída general).
+
+## The selected path does not contain a main\iw_00.iwd file.
+- Tienes que seleccionar la carpeta donde tienes el **Juego Base**.
+  - **NO** la carpeta de `getREKT` u otra cosa.
+    - Si el fallo persiste, significa que te falta dicho archivo del juego base. Puedes intentar con [Verificar la integridad de los archivos del juego](../wiki/Preguntas-Frecuentes#cómo-puedo-repararverificar-mis-archivos-de-juego) o descargar de nuevo el juego leyendo [¿Qué versiones del juego puedo usar?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)
+
+## Couldn't load library: binkw32.dll
 - Elimina tu `t5m.ini` para que al iniciar el `t5m.exe` te pida seleccionar la carpeta donde tienes CoD: BO instalado.
   - Si el fallo persiste, significa que te falta dicho archivo del juego base. Puedes intentar con [Verificar la integridad de los archivos del juego](../wiki/Preguntas-Frecuentes#cómo-puedo-repararverificar-mis-archivos-de-juego) o descargar de nuevo el juego leyendo [¿Qué versiones del juego puedo usar?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)
+
+## You have specified an incorrect username / password.
+- Has puesto mal tu **Usuario** o **Contraseña**, recuerda que debes crearte una cuenta en [getREKT](https://getrektby.us/) y verificar tu cuenta con el correo que te han enviado.
+  - Quizás debas eliminar tu `credentials.ini` en caso de que no te pregunte para poner tu usuario y contraseña.
+
+## EXE_CANNOT_FIND_ZONE
+- Suponiendo que tienes el `localization.txt` en la carpeta del **Juego Base**, y que su idioma (la primer línea de todas cuando lo abres) está presente en la carpeta `zone` (por ejemplo: `localization.txt` dice **Spanish** y tienes una carpeta `zone\Spanish`), es que tus archivos del juego están corruptos, prueba con [Verificar la integridad de los archivos del juego](../wiki/Preguntas-Frecuentes#cómo-puedo-repararverificar-mis-archivos-de-juego) o descargar de nuevo el juego leyendo [¿Qué versiones del juego puedo usar?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)
 
 ## Could not load image
 - Tus archivos del juego están corruptos, prueba con [Verificar la integridad de los archivos del juego](../wiki/Preguntas-Frecuentes#cómo-puedo-repararverificar-mis-archivos-de-juego) o descargar de nuevo el juego leyendo [¿Qué versiones del juego puedo usar?](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)
