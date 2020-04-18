@@ -3,6 +3,7 @@
 - Conexión a Internet.
 - Una copia del **[Call of Duty: Black Ops](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar)**.
   - Los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar) no son obligatorios, a menos que quieras jugar algo de un DLC.
+    - Puedes optar por el **[Dedicated Server Edition](../wiki/Servidor#optimizar-servidor)** que trae lo justo y necesario.
 - Permitir `t5m.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
 - Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
   - Bastante útil para cuando debas editar los archivos archivos `.bat` y `.cfg` de más abajo.
@@ -44,12 +45,16 @@
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 
 ## Paso #01: Eliminar archivos innecesarios
-Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recursos y mejorando los tiempos de carga...además tendrás un servidor con un peso de ~1.00 GB.\
-&nbsp;&nbsp;\* Es muy probable que al iniciar el t5m.exe directamente (ya sea para actualizar o por error), te saldrá **EXE_CANNOT_FIND_ZONE** al finalizar (esto es porque va a iniciar el juego, y no encuentra los archivos necesarios...pero no afectará al servidor dedicado)
-
+- Hacer este paso dará una mejora de rendimiento y estabilidad, usando menos recursos y mejorando los tiempos de carga...además tendrás un servidor con un peso de ~1.00 GB.
+  - Es muy probable que al iniciar el `t5m.exe` directamente (ya sea para actualizar o por error), te saldrá **EXE_CANNOT_FIND_ZONE** al finalizar (esto es porque va a iniciar el juego, y no encuentra los archivos necesarios...pero no afectará al servidor dedicado).
 - Deberás eliminar todos los archivos / carpetas, excepto:
+  - La otra opción es que descarges el **Dedicated Server Edition** que ya trae lo justo y necesario:
+    - [AlterWarez](https://dss0.cc/alterwarez/download/t5_dedicated_server_full.torrent) | Incluye una versión vieja de T5M, ten cuidado...
+    - [Google Drive](https://drive.google.com/file/d/15p0JotzNuv2FjPA0kRFqRm6FizqXi2kw/view) | Incluye una versión vieja de T5M, ten cuidado...
+    - [Google Drive](https://drive.google.com/file/d/1657qrP0D2UHNopmevDans8H09LfPlSHC/view) | Incluye solamente los archivos de abajo. :P 
+      - [Mirror 1](https://drive.google.com/file/d/15ZDqQI0PIWzQ8C-wjyNwmE1JL-AnilR1/view) - [Mirror 2](https://drive.google.com/file/d/17_pUojopN4AKwMdZgFCDE3bcDCDvLIa0/view) - [Mirror 3](https://drive.google.com/file/d/1AZQ83VuCGcFHs0Xtu46wmB-MQjM1EdPR/view)
 ```
- main\iw_00.iwd
+- main\iw_00.iwd
 - zone\common\code_post_gfx_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
 - zone\common\code_pre_gfx_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
 - zone\common\common_mp.ff
