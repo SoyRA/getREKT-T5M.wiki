@@ -8,6 +8,8 @@
 - Permitir `t5m.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
 
 ### Aviso
+- 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [getREKT T5M : Descarga e Instalación de Black Ops 1 - YouTube](https://www.youtube.com/watch?v=o3fYmgdtwBA)
+  - El vídeo se hace como si no tenés nada, donde te tocará descargar e instalar el juego base y se te enseñará a como instalar getREKT T5M, jugar en Solo, Crear y Unirte a las Partidas, etc.
 - T5M no edita tus archivos del juego, así que puedes [tener el juego de Steam y T5M en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-tener-el-juego-de-steam-y-t5m-en-la-misma-carpeta) y no preocuparte por [algún tipo de ban](../wiki/Preguntas-Frecuentes#puedo-tener-vac-o-game-ban-por-usar-t5m).
 - Quizás debas desactivar el Antivirus temporalmente para luego agregar el `t5m.exe` a la lista de permitidos.
   - Algunas detecciones son porque el archivo puede auto-actualizarse, pero también por una librería XML que utiliza el mismo (o sea, son falsos positivos).
