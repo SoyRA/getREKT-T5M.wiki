@@ -1,3 +1,10 @@
+<p align="center"><a href="https://www.youtube.com/watch?v=Yw0B9dlMhgA"><img src="https://img.youtube.com/vi/Yw0B9dlMhgA/maxresdefault.jpg" alt="YT-Video" width="854" height="480"></img></a></p>
+
+- El vídeo se hace como si venís de Steam, donde solo te faltaría getREKT y los DLC.
+  - Pero con la particularidad de que usarás esa misma copia de Steam para usar getREKT, LinkerMod y BGamer sin perder el acceso al juego original (o sea, una sola copia para todo sin necesidad de copiarla en otro lado).
+
+***
+
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
 <b>-</b> <b>BGamer T5 LAN</b> modifica tus archivos del juego base, sigue leyendo para saber cuáles!<br>
@@ -135,6 +142,7 @@
     - Especialmente si no tienes los [DLC](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar), dado que son obligatorios en este Proyecto.
 - La otra opción es que hagas un **Enlace Simbólico**.
   - Ya sea con el _Símbolo del sistema_ usando `MKLINK` o con programas como [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html).
+    - Aquí tienes un [vídeo tutorial](https://www.youtube.com/watch?v=Yw0B9dlMhgA) que hice al respecto.
 
 ### ¿Qué hace el Start Hostmode?
 - Al estar desactivado (**not active!**), significa que iniciarás el Singleplayer o el Multiplayer, para conectarte a la IP que has puesto en **Host IP** (ya sea manual o automáticamente).
