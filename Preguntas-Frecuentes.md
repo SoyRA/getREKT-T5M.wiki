@@ -16,6 +16,7 @@
     * [Mirror 1](https://drive.google.com/file/d/1Fmumc-xiyP97x6Alb7Rm2-zIW7jEA9QK/view) - [Mirror 2](https://drive.google.com/file/d/1PQyEoRvwiAzd8GJPV6RT_R77-4R1xVsa/view) - [Mirror 3](https://drive.google.com/file/d/1cxbyxjFRwWgWbMeAafezrz1UGNqcyfe4/view) - Basado en la última versión de Steam.
   - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EWyPhsiZl7hKkFi6eM7QKjABne4yR-rtYLn0VBdlRwPN8g?e=aaP1cg) (Español - Juego completo + DLC)
     * [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETK9q673hXxBoqgeUx5DeB8BgAKmTvWnStkKKhEecrI7iA?e=kyZeBY) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EU3297XPI8lMtCwhjWb-yL4BHtT1hJsotG5fRGJ4wn2Ydw?e=ZH5SGJ) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EQurqpaQmtFFkyzj_1dVZO8BS0U2wuPdXQ8L5a2qs0DI_g?e=UI10y0) - Basado en la última versión de Steam.
+      * ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/EgPINMVRhDpGnWydMpEVxx4BGylaNljBolM6N0DpLGkwEg?e=dF9Amp).
 
 ## ¿Necesito los DLC para jugar?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
