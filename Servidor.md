@@ -55,6 +55,7 @@
       - [Mirror 1](https://drive.google.com/file/d/15ZDqQI0PIWzQ8C-wjyNwmE1JL-AnilR1/view) - [Mirror 2](https://drive.google.com/file/d/17_pUojopN4AKwMdZgFCDE3bcDCDvLIa0/view) - [Mirror 3](https://drive.google.com/file/d/1AZQ83VuCGcFHs0Xtu46wmB-MQjM1EdPR/view)
     - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ERzyuAfLiL1LoerDQPJU1mwBOfnL5cJ3a_7f96q9o57-hA?e=wzh5Rd) | Incluye solamente los archivos de abajo. :P 
       - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Ed6fgFHR_iBKhkRi9JtSjxgBwKynEyuQdcmfZRVVs-PcIA?e=w5biQ3) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EafFU7ojOjBHp5RcBL-RcYIBZbttmunOgEhuac7BzJ9XdQ?e=luQUNP) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Ef_6OBC2saVGmnJHUd-buMsBFc68_QoLly7gFL-llBgwiw?e=gw5kz2)
+        - ¿Algún archivo corrupto? revisa [este enlace](https://mmsai-my.sharepoint.com/:f:/g/personal/y5rijfzq_stu_1tb_fun/EruISeValrtOtn07DRd6ZjYBaQJFzk9ePMrMj__brfbRxw?e=Untrf6).
 ```
 - main\iw_00.iwd
 - zone\common\code_post_gfx_mp.ff (Eliminarlo aquí en caso de tenerlo en \getREKT\zone\common)
