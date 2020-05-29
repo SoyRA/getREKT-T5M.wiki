@@ -1,5 +1,5 @@
 ## ¿Donde puedo descargar la última versión de T5M?
-- Descarga el **[t5m.exe](https://cdn.discordapp.com/attachments/624625601331986432/624625631673712650/t5m.exe)** para obtener siempre la última versión.
+- Descarga el **[t5m.exe](https://dereferer.me/?ohA0gd5kpDmxeorVP7W3-dlO9Jz9Nb9bnxrG_PjoxGKB4Ww2wgOZbbeKz3VpnO4OLx27m6rJo4JqeZz0Ez7x_7Kky2zKV9lZOERrrBDDylejPLwke48b_xj8dGN8AL)** para obtener siempre la última versión.
   - Quizás debas visitar el **[Discord de getREKT](../blob/master/README.md#enlaces-de-getrekt)** por si hay un link nuevo y yo no lo he actualizado. :P 
 - La otra opción es descargar el **[getREKT-T5M-13b4d1a-dirty-63.7z](https://drive.google.com/file/d/1wmKWIMsyWahqHNnUlR-49hQ4DQaRHEWp/view)** (la contraseña es `rekt`).
   - Actualizado al 01/03/2020 a las 19:10 (UTC -3)...quizás te sirva de algo, pero no será la solución definitiva a tus problemas. Además de que necesitas de programas como [WinRAR](https://www.winrar.es/) o [7-Zip](https://www.7-zip.org/) para extraerlo.
