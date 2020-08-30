@@ -28,23 +28,23 @@
 
 ## Colores
 Puedes poner tu nombre, nombre del servidor, etc. en uno de los 17 colores posibles que hay!
-- `^1` = Rojo
-- `^2` = Verde
-- `^3` = Amarillo
-- `^4` = Azul
-- `^5` = Cyan
-- `^6` = Rosa
-- `^7` = Blanco (por defecto)
-- `^8` = Gris
-- `^9` = Marrón
-- `^0` = Negro
-- `^;` = Verde Oscuro
-- `^:` = Rojo Oscuro
-- `^@` = Naranja Oscuro
-- `^=` = Azul Claro
-- `^>` = Gris Claro
-- `^<` = Naranja
-- `^?` = Púrpura
+- ![#ff3333](https://via.placeholder.com/15/ff3333/000000?text=+) `^1` = Rojo
+- ![#00ff00](https://via.placeholder.com/15/00ff00/000000?text=+) `^2` = Verde
+- ![#ffff80](https://via.placeholder.com/15/ffff80/000000?text=+) `^3` = Amarillo
+- ![#0000ff](https://via.placeholder.com/15/0000ff/000000?text=+) `^4` = Azul
+- ![#00ffff](https://via.placeholder.com/15/00ffff/000000?text=+) `^5` = Cyan
+- ![#ff5cff](https://via.placeholder.com/15/ff5cff/000000?text=+) `^6` = Rosa
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) `^7` = Blanco (por defecto)
+- ![#99a3b0](https://via.placeholder.com/15/99a3b0/000000?text=+) `^8` = Gris
+- ![#a69169](https://via.placeholder.com/15/a69169/000000?text=+) `^9` = Marrón
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) `^0` = Negro
+- ![#3cb800](https://via.placeholder.com/15/3cb800/000000?text=+) `^;` = Verde Oscuro
+- ![#d80000](https://via.placeholder.com/15/d80000/000000?text=+) `^:` = Rojo Oscuro
+- ![#a55900](https://via.placeholder.com/15/a55900/000000?text=+) `^@` = Naranja Oscuro
+- ![#0079c5](https://via.placeholder.com/15/0079c5/000000?text=+) `^=` = Azul Claro
+- ![#adbec8](https://via.placeholder.com/15/adbec8/000000?text=+) `^>` = Gris Claro
+- ![#f7941d](https://via.placeholder.com/15/f7941d/000000?text=+) `^<` = Naranja
+- ![#804795](https://via.placeholder.com/15/804795/000000?text=+) `^?` = Púrpura
 
 ## Crear una partida
 <blockquote>

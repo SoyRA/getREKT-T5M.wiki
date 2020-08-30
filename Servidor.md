@@ -5,11 +5,11 @@
   - Los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlc-para-jugar) no son obligatorios, a menos que quieras jugar algo de un DLC.
     - Puedes optar por el **[Dedicated Server Edition](../wiki/Servidor#optimizar-servidor)** que trae lo justo y necesario.
 - Permitir `t5m.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
-- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25)
+- Un editor de texto más "avanzado", como [Notepad++](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=25)
   - Bastante útil para cuando debas editar los archivos archivos `.bat` y `.cfg` de más abajo.
-- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=27).
+- Habilitar la opción para ver la [Extensión de los Archivos](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=27).
   - Bastante útil para que sepas cual es el archivo `.bat` y `.cfg`. :P 
-- [Abrir los puertos](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
+- [Abrir los puertos](https://sjsolojuegos.cf/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
 
 ### Aviso
 - T5M no edita tus archivos del juego, así que puedes [tener el juego de Steam y T5M en la misma carpeta](../wiki/Preguntas-Frecuentes#puedo-tener-el-juego-de-steam-y-t5m-en-la-misma-carpeta) y no preocuparte por [algún tipo de ban](../wiki/Preguntas-Frecuentes#puedo-tener-vac-o-game-ban-por-usar-t5m).

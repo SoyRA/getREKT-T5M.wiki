@@ -4,6 +4,14 @@
 - La otra opción es descargar el **[getREKT-T5M-13b4d1a-dirty-63.7z](https://drive.google.com/file/d/1wmKWIMsyWahqHNnUlR-49hQ4DQaRHEWp/view)** (la contraseña es `rekt`).
   - Actualizado al 01/03/2020 a las 19:10 (UTC -3)...quizás te sirva de algo, pero no será la solución definitiva a tus problemas. Además de que necesitas de programas como [WinRAR](https://www.winrar.es/) o [7-Zip](https://www.7-zip.org/) para extraerlo.
 
+## ¿Es T5M un virus?
+- No, aunque en sitios como [VirusTotal](https://www.virustotal.com/gui/file/85991498ed26bd2484943356cc5ec9e3631c75f8a284a206b273eda254792a0b/detection) digan lo contrario.
+  - O incluso el **Windows Defender** y tu **Navegador**.
+- Esto se debe principalmente a:
+  - El `t5m.exe` utiliza parte del código de [FiveM](https://fivem.net/), donde una [librería XML](https://github.com/citizenfx/fivem/blob/master/code/client/launcher/Updater.cpp#L305-L314) causa una gran cantidad de falsos positivos.
+  - El `t5m.exe` modifica la memoria del juego para hacer cambios.
+- T5M no es un virus y no deberías de preocuparte, siempre asegurate de descargarlo del sitio oficial y todo estará bien.
+
 ## ¿Qué versiones del juego puedo usar?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/42700/).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
